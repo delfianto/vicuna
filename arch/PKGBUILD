@@ -1,5 +1,5 @@
 pkgname=vicuna
-pkgver=0.2.1.tc
+pkgver=0.2.1
 pkgrel=2
 pkgdesc='Terminal client for Ollama'
 arch=('x86_64')
