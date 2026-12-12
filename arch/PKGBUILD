@@ -5,6 +5,7 @@ pkgdesc='Terminal client for Ollama'
 arch=('x86_64')
 url='https://github.com/delfianto/vicuna'
 license=('MIT')
+groups=('tc')
 depends=('glibc' 'libgcc' 'ca-certificates')
 provides=("vicuna-bin=$pkgver-$pkgrel")
 conflicts=('vicuna-bin')
