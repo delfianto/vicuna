@@ -1,5 +1,5 @@
 pkgname=vicuna
-pkgver=0.2.1
+pkgver=0.2.2
 pkgrel=1
 pkgdesc='Terminal client for Ollama'
 arch=('x86_64')
@@ -7,18 +7,17 @@ url='https://github.com/delfianto/vicuna'
 license=('MIT')
 groups=('tc')
 depends=('glibc' 'libgcc' 'ca-certificates')
-makedepends=('cargo')
+makedepends=('cargo' 'clang')
 options=('!strip' '!debug')
 PKGDEST="$startdir/pkg"
 SRCDEST="$startdir/src"
 BUILDDIR="$startdir/src/build"
 source=("$url/releases/download/v$pkgver/$pkgname-$pkgver.tar.gz")
-sha256sums=('cd2eec05bfb12f80afa8b43b60ec1558326732c4f3c9b73f2a3bc0fc99d82446')
+sha256sums=('c44cc2b5c0a8b75deffeb61c71b78b511437659f743f4501e14b65d9724d4d44')
 
 build() {
     mkdir -p "$startdir/pkg"
     cd "$srcdir/$pkgname-$pkgver"
-    unset CFLAGS CXXFLAGS LDFLAGS RUSTFLAGS
     cargo build --release --locked
 }
 

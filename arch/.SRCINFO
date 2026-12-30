@@ -1,18 +1,19 @@
 pkgbase = vicuna
 	pkgdesc = Terminal client for Ollama
-	pkgver = 0.2.1
+	pkgver = 0.2.2
 	pkgrel = 1
 	url = https://github.com/delfianto/vicuna
 	arch = x86_64
 	groups = tc
 	license = MIT
 	makedepends = cargo
+	makedepends = clang
 	depends = glibc
 	depends = libgcc
 	depends = ca-certificates
 	options = !strip
 	options = !debug
-	source = https://github.com/delfianto/vicuna/releases/download/v0.2.1/vicuna-0.2.1.tar.gz
-	sha256sums = cd2eec05bfb12f80afa8b43b60ec1558326732c4f3c9b73f2a3bc0fc99d82446
+	source = https://github.com/delfianto/vicuna/releases/download/v0.2.2/vicuna-0.2.2.tar.gz
+	sha256sums = c44cc2b5c0a8b75deffeb61c71b78b511437659f743f4501e14b65d9724d4d44
 
 pkgname = vicuna
